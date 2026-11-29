@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hasan Yalçın Veteriner Kliniği · Banaz, Uşak</title>
+<meta name="description" content="Hasan Yalçın Veteriner Kliniği — Cumhuriyet Mah., Atatürk Cd. No:23/B, Banaz/Uşak. Pazartesi–Cumartesi 09:00–18:30. Randevu: 0551 202 90 31.">
+<meta name="theme-color" content="#FAF7F2">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Hasan Yalçın Veteriner Kliniği · Banaz, Uşak">
+<meta property="og:description" content="Banaz'da dostlarınız için yakın, güvenilir veteriner hekimliği. Pzt–Cmt 09:00–18:30.">
+<meta property="og:image" content="https://mtahirvural.github.io/demo-sites/hasan-yalcin-veteriner-banaz/images/og.jpg">
+<meta property="og:url" content="https://mtahirvural.github.io/demo-sites/hasan-yalcin-veteriner-banaz/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="images/hero.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"VeterinaryCare","name":"Hasan Yalçın Veteriner Kliniği","telephone":"+905512029031",
+"address":{"@type":"PostalAddress","streetAddress":"Cumhuriyet Mah., Atatürk Cd. No:23/B","postalCode":"64500","addressLocality":"Banaz","addressRegion":"Uşak","addressCountry":"TR"},
+"geo":{"@type":"GeoCoordinates","latitude":38.7373623,"longitude":29.755165},
+"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"09:00","closes":"18:30"}]}
+</script>
+<style>
+:root{
+  --cream:#FAF7F2; --cream-2:#F3EEE5; --paper:#FFFFFF; --ink:#1D1D1F; --ink-2:#4A4A4F; --ink-3:#86868B;
+  --sage:#3F5E45; --sage-2:#5F8466; --sage-soft:#E6EDE4; --terra:#C0693F; --terra-soft:#F6E6DC;
+  --line:rgba(29,29,31,.09); --radius:28px;
+  --serif:"Fraunces", ui-serif, Georgia, serif;
+  --sans:"Inter", -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1180px,100% - 48px);margin-inline:auto}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--sage-2)}
+h1,h2,h3{font-family:var(--serif);font-weight:500;font-optical-sizing:none;font-variation-settings:"opsz" 60;letter-spacing:-.02em;line-height:1.04}
+h2{font-size:clamp(36px,5.2vw,64px)}
+.lead{font-size:clamp(18px,1.6vw,21px);color:var(--ink-2);max-width:40ch}
+
+/* demo bar */
+.demo{background:var(--ink);color:#d9d9de;font-size:12.5px;text-align:center;padding:8px 16px;line-height:1.5}
+.demo a{white-space:nowrap;color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.3)}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(250,247,242,.72);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid transparent;transition:border-color .3s}
+.nav.scrolled{border-bottom-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:15px;letter-spacing:-.01em;white-space:nowrap}
+.brand img{width:28px;height:28px;border-radius:8px}
+.links{display:flex;gap:28px;font-size:14px}
+.links a{text-decoration:none;color:var(--ink-2);transition:color .2s}
+.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;font-weight:500;text-decoration:none;font-size:16px;padding:14px 26px;transition:transform .25s var(--ease),background .25s,box-shadow .25s;white-space:nowrap}
+.btn:active{transform:scale(.97)}
+.btn-primary{background:var(--sage);color:#fff;box-shadow:0 8px 24px -10px rgba(63,94,69,.6)}
+.btn-primary:hover{background:#34503A;transform:translateY(-1px)}
+.btn-ghost{background:rgba(29,29,31,.06);color:var(--ink)}
+.btn-ghost:hover{background:rgba(29,29,31,.1)}
+.btn-sm{padding:9px 18px;font-size:14px}
+.btn svg{width:18px;height:18px}
+
+/* hero */
+.hero{padding:clamp(48px,6vw,84px) 0 0;text-align:center}
+.hero .eyebrow{margin-bottom:22px}
+.hero h1{font-size:clamp(46px,7.4vw,100px);max-width:12ch;margin:0 auto}
+.hero h1 em{font-style:italic;color:var(--sage)}
+.hero .sub{margin:22px auto 0;font-size:clamp(17px,1.7vw,22px);color:var(--ink-2);max-width:34ch}
+.hero .cta{display:flex;gap:12px;justify-content:center;margin-top:34px;flex-wrap:wrap}
+.status{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--ink-2);margin-top:22px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--ink-3)}
+.status.open .dot{background:#34A853;box-shadow:0 0 0 4px rgba(52,168,83,.15)}
+.status.closed .dot{background:var(--terra)}
+.hero-media{margin:clamp(40px,5vw,64px) auto 0;width:min(1320px,100% - 32px);border-radius:clamp(22px,3vw,40px);overflow:hidden;aspect-ratio:16/8.2;position:relative;background:var(--cream-2)}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;transform:scale(1.08);transition:transform 1.6s var(--ease)}
+.hero-media.in img{transform:scale(1)}
+.tag{position:absolute;left:18px;bottom:16px;font-size:11px;color:rgba(255,255,255,.85);background:rgba(0,0,0,.28);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:5px 10px;border-radius:999px}
+
+/* trust */
+.trust{padding:56px 0 0}
+.trust .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.trust .item{padding:28px 24px;text-align:center}
+.trust .item+.item{border-left:1px solid var(--line)}
+.trust .big{font-family:var(--serif);font-size:34px;letter-spacing:-.02em;line-height:1.1}
+.trust .big .star{color:var(--terra)}
+.trust .small{font-size:14px;color:var(--ink-3);margin-top:4px}
+
+section{scroll-margin-top:70px}
+.sec{padding:clamp(88px,12vw,150px) 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:56px;flex-wrap:wrap}
+.sec-head h2{max-width:14ch;margin-top:14px}
+
+/* intro split */
+.intro{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(32px,6vw,90px);align-items:center}
+.intro .photo{border-radius:var(--radius);overflow:hidden;aspect-ratio:4/5;position:relative}
+.intro .photo img{width:100%;height:100%;object-fit:cover;object-position:40% 50%}
+.intro h2{margin:14px 0 24px}
+.intro p+p{margin-top:16px}
+.facts{margin-top:34px;display:grid;gap:14px}
+.fact{display:flex;gap:14px;align-items:flex-start;font-size:16px;color:var(--ink-2)}
+.fact svg{flex:none;width:22px;height:22px;color:var(--sage);margin-top:2px}
+
+/* services */
+.services{background:var(--paper)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:var(--cream);border-radius:var(--radius);padding:34px 28px 30px;display:flex;flex-direction:column;min-height:280px;transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.card:hover{transform:translateY(-4px);box-shadow:0 24px 50px -30px rgba(29,29,31,.35)}
+.card .ico{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:var(--sage-soft);color:var(--sage);margin-bottom:auto}
+.card:nth-child(2n) .ico{background:var(--terra-soft);color:var(--terra)}
+.card .ico svg{width:26px;height:26px}
+.card h3{font-size:25px;margin:40px 0 10px}
+.card p{font-size:15px;color:var(--ink-2)}
+.note{font-size:14px;color:var(--ink-3);margin-top:28px}
+.duo{display:grid;grid-template-columns:1.4fr 1fr;gap:18px;margin-top:18px}
+.duo figure{border-radius:var(--radius);overflow:hidden;position:relative;aspect-ratio:16/10}
+.duo figure:last-child{aspect-ratio:auto}
+.duo img{width:100%;height:100%;object-fit:cover}
+.duo figure:last-child img{position:absolute;inset:0}
+
+/* reviews */
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+blockquote{background:var(--paper);border-radius:var(--radius);padding:44px 40px;display:flex;flex-direction:column;justify-content:space-between;gap:30px}
+blockquote p{font-family:var(--serif);font-size:clamp(21px,2vw,27px);line-height:1.32;letter-spacing:-.01em}
+blockquote p::before{content:"“";color:var(--terra)}
+blockquote p::after{content:"”";color:var(--terra)}
+blockquote footer{font-size:14px;color:var(--ink-3);display:flex;justify-content:space-between;gap:12px}
+.stars{color:var(--terra);letter-spacing:2px}
+
+/* hours + location */
+.visit{display:grid;grid-template-columns:1fr 1.25fr;gap:18px}
+.panel{background:var(--paper);border-radius:var(--radius);padding:40px}
+.panel h3{font-size:30px;margin-bottom:6px}
+.hours{list-style:none;margin-top:26px}
+.hours li{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line);font-size:16px}
+.hours li:last-child{border-bottom:0}
+.hours li.today{font-weight:600}
+.hours li.today span:first-child::after{content:"Bugün";font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--sage);background:var(--sage-soft);border-radius:999px;padding:3px 8px;margin-left:10px;vertical-align:2px}
+.hours .off{color:var(--ink-3)}
+.badge{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;padding:6px 12px;border-radius:999px;background:var(--cream-2);color:var(--ink-2)}
+.badge.open{background:#E3F2E6;color:#1E7A3A}
+.badge.closed{background:var(--terra-soft);color:#9A4A22}
+.map{border-radius:var(--radius);overflow:hidden;background:var(--cream-2);display:flex;flex-direction:column}
+.map iframe{width:100%;flex:1;min-height:340px;border:0;filter:saturate(.55) sepia(.12) contrast(.98)}
+.map .addr{background:var(--paper);padding:26px 30px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.map .addr strong{display:block;font-size:17px;font-weight:600}
+.map .addr span{font-size:15px;color:var(--ink-2)}
+
+/* closing */
+.closing{position:relative;text-align:center;color:#fff;border-radius:clamp(22px,3vw,40px);overflow:hidden;width:min(1320px,100% - 32px);margin:0 auto;padding:clamp(90px,12vw,150px) 24px}
+.closing img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.closing::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(28,38,30,.55),rgba(28,38,30,.78));z-index:-1}
+.closing h2{max-width:16ch;margin:0 auto}
+.closing p{margin:18px auto 0;font-size:19px;opacity:.88;max-width:36ch}
+.closing .cta{display:flex;gap:12px;justify-content:center;margin-top:34px;flex-wrap:wrap}
+.closing .btn-primary{background:#fff;color:var(--ink);box-shadow:none}
+.closing .btn-primary:hover{background:#f1f1f1}
+.closing .btn-ghost{background:rgba(255,255,255,.16);color:#fff;backdrop-filter:blur(8px)}
+
+/* footer */
+footer.site{padding:72px 0 40px;font-size:14px;color:var(--ink-3)}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px;padding-bottom:36px;border-bottom:1px solid var(--line)}
+.foot h4{font-size:13px;font-weight:600;color:var(--ink);margin-bottom:12px}
+.foot p,.foot a{color:var(--ink-2);text-decoration:none;line-height:1.8}
+.foot a:hover{color:var(--ink)}
+.fine{padding-top:24px;display:grid;gap:10px;font-size:12.5px;line-height:1.6}
+.fine a{color:var(--ink-2)}
+
+/* mobile action bar */
+.mbar{display:none}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .rv{opacity:1;transform:none;transition:none}
+  .hero-media img{transform:none;transition:none}
+  .card,.btn{transition:none}
+}
+
+@media (max-width:1000px){
+  .grid{grid-template-columns:1fr 1fr}
+  .links{display:none}
+}
+@media (max-width:760px){
+  .wrap{width:calc(100% - 40px)}
+  .nav .wrap{height:54px}
+  .brand span{font-size:14px}
+  .hero{padding-top:52px}
+  .hero h1{font-size:46px}
+  .hero .cta .btn{flex:1 1 0;min-width:0;padding:15px 18px}
+  .hero-media{aspect-ratio:4/4.4;width:calc(100% - 24px);margin-top:44px}
+  .hero-media img{object-position:62% 50%}
+  .trust{padding-top:40px}
+  .trust .wrap{grid-template-columns:1fr;border:0}
+  .trust .item{border-top:1px solid var(--line);padding:20px 8px;display:flex;justify-content:space-between;align-items:baseline;text-align:left}
+  .trust .item+.item{border-left:0}
+  .trust .item:last-child{border-bottom:1px solid var(--line)}
+  .trust .big{font-size:26px}
+  .sec{padding:84px 0}
+  .sec-head{margin-bottom:36px}
+  .intro{grid-template-columns:1fr}
+  .intro .photo{aspect-ratio:4/3.6}
+  .grid{grid-template-columns:1fr;gap:12px}
+  .card{min-height:0;padding:26px 24px;flex-direction:row;gap:18px;align-items:flex-start}
+  .card .ico{margin:0;flex:none;width:46px;height:46px;border-radius:14px}
+  .card h3{margin:2px 0 6px;font-size:22px}
+  .duo{grid-template-columns:1fr;gap:12px}
+  .duo figure:last-child{aspect-ratio:4/3}
+  .quotes{grid-template-columns:1fr;gap:12px}
+  blockquote{padding:32px 26px}
+  .visit{grid-template-columns:1fr;gap:12px}
+  .panel{padding:30px 24px}
+  .map iframe{min-height:300px}
+  .map .addr{padding:22px 24px}
+  .map .addr .btn{width:100%}
+  .closing{width:calc(100% - 24px);padding:84px 22px}
+  .closing .cta .btn{flex:1 1 0;min-width:0;padding:15px 16px}
+  .foot{grid-template-columns:1fr;gap:26px}
+  footer.site{padding-bottom:110px}
+  .mbar{display:flex;gap:10px;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;padding:8px;border-radius:999px;background:rgba(250,247,242,.8);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);box-shadow:0 12px 40px -12px rgba(0,0,0,.25);border:1px solid var(--line);transform:translateY(140%);transition:transform .45s var(--ease)}
+  .mbar.show{transform:none}
+  .mbar .btn{flex:1;padding:13px 10px;font-size:15px}
+}
+</style>
+</head>
+<body>
+
+<div class="demo" role="note">Bu bir tanıtım (demo) sitesidir. · Mehmet Tahir Vural · <a href="tel:+905533621771">0553 362 17 71</a> · <a href="mailto:m.tahir.vural@gmail.com">m.tahir.vural@gmail.com</a></div>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Hasan Yalçın Veteriner Kliniği — başa dön"><img src="favicon.svg" alt=""><span>Hasan Yalçın Veteriner</span></a>
+    <nav class="links" aria-label="Bölümler">
+      <a href="#hakkinda">Klinik</a><a href="#hizmetler">Hizmetler</a><a href="#yorumlar">Yorumlar</a><a href="#ziyaret">Saatler &amp; Konum</a>
+    </nav>
+    <a class="btn btn-primary btn-sm js-wa" href="tel:+905512029031">Randevu Al</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow rv">Veteriner Kliniği · Banaz, Uşak</p>
+      <h1 class="rv d1">Hasan Yalçın <em>Veteriner</em> Kliniği</h1>
+      <p class="sub rv d2">Can dostlarınız için Banaz'ın merkezinde, yakın ve özenli veteriner hekimliği.</p>
+      <div class="cta rv d3">
+        <a class="btn btn-primary js-wa" href="tel:+905512029031">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.7-.1 1.3Z"/></svg>
+          Randevu Al</a>
+        <a class="btn btn-ghost" href="tel:+905512029031">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg>
+          Ara</a>
+      </div>
+      <div class="status rv d3 js-status" aria-live="polite"><span class="dot"></span><span class="js-status-text">Pzt–Cmt 09:00–18:30</span></div>
+    </div>
+    <figure class="hero-media" id="heroMedia">
+      <img src="images/hero.jpg" alt="Bir kedi ile küçük bir köpek krem renkli örtünün üzerinde yan yana oturuyor" width="2400" height="1597" fetchpriority="high">
+      <figcaption class="tag">Temsili stok fotoğraf</figcaption>
+    </figure>
+  </section>
+
+  <section class="trust" aria-label="Öne çıkanlar">
+    <div class="wrap">
+      <div class="item rv"><div class="big">4,3 <span class="star">★</span></div><div class="small">Google Haritalar · 6 yorum</div></div>
+      <div class="item rv d1"><div class="big">6 gün</div><div class="small">Pazartesi–Cumartesi açık</div></div>
+      <div class="item rv d2"><div class="big">Banaz</div><div class="small">Atatürk Caddesi, Cumhuriyet Mah.</div></div>
+    </div>
+  </section>
+
+  <section class="sec" id="hakkinda">
+    <div class="wrap intro">
+      <div class="photo rv"><img src="images/care.jpg" alt="Veteriner hekim kucağında tüylü küçük bir köpek tutuyor" loading="lazy" width="1400" height="933"><span class="tag">Temsili stok fotoğraf</span></div>
+      <div>
+        <p class="eyebrow rv">Klinik</p>
+        <h2 class="rv d1">Her dostun kendi hikâyesi var.</h2>
+        <p class="lead rv d2">Sorumlu veteriner hekim Hasan Yalçın'ın kliniği, Banaz merkezde Atatürk Caddesi üzerinde. Muayeneden aşı takvimine kadar dostlarınızın sağlığı için sakin ve güler yüzlü bir ortam.</p>
+        <div class="facts">
+          <div class="fact rv d2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Cumhuriyet Mah., Atatürk Cd. No:23/B, 64500 Banaz/Uşak</span></div>
+          <div class="fact rv d3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Pazartesi–Cumartesi 09:00–18:30 · Pazar kapalı</span></div>
+          <div class="fact rv d3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg><a href="tel:+905512029031" style="text-decoration:none">0551 202 90 31</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec services" id="hizmetler">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="eyebrow rv">Hizmetler</p><h2 class="rv d1">Sağlıklı günler için temel bakım.</h2></div>
+        <p class="lead rv d2">Dostunuzun ihtiyacına göre muayene, koruyucu hekimlik ve düzenli takip.</p>
+      </div>
+      <div class="grid">
+        <article class="card rv">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3v6a4 4 0 0 0 8 0V3"/><path d="M9 13v2a5 5 0 0 0 10 0v-2"/><circle cx="19" cy="11" r="2"/></svg></div>
+          <div><h3>Muayene ve teşhis</h3><p>Genel sağlık muayenesi ve şikâyete yönelik değerlendirme.</p></div>
+        </article>
+        <article class="card rv d1">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m18 2 4 4"/><path d="m17 7 3-3"/><path d="M19 9 8.7 19.3a2.4 2.4 0 0 1-3.4 0l-.6-.6a2.4 2.4 0 0 1 0-3.4L15 5"/><path d="m9 11 4 4"/><path d="m5 19-3 3"/></svg></div>
+          <div><h3>Aşılama</h3><p>Aşı takvimi ve koruyucu hekimlik uygulamaları.</p></div>
+        </article>
+        <article class="card rv d2">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18"/><path d="m9 15 2 2 4-4"/></svg></div>
+          <div><h3>Rutin kontroller</h3><p>Düzenli sağlık kontrolleri ve tedavi sonrası takip.</p></div>
+        </article>
+        <article class="card rv d3">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11h16a8 8 0 0 1-16 0Z"/><path d="M12 3c1.5 1.2 1.5 3.8 0 5M8 4.5c1 .8 1 2.4 0 3.2M16 4.5c1 .8 1 2.4 0 3.2"/></svg></div>
+          <div><h3>Beslenme danışmanlığı</h3><p>Yaşa ve ihtiyaca uygun beslenme önerileri.</p></div>
+        </article>
+      </div>
+      <p class="note rv">Hizmet kapsamı ve uygun zaman için lütfen kliniği arayın.</p>
+      <div class="duo">
+        <figure class="rv"><img src="images/exam.jpg" alt="Veteriner hekim muayene masasında bir köpeği stetoskopla dinliyor" loading="lazy" width="1600" height="1067"><figcaption class="tag">Temsili stok fotoğraf</figcaption></figure>
+        <figure class="rv d1"><img src="images/cat.jpg" alt="Veteriner hekim bir kediyi stetoskopla muayene ediyor" loading="lazy" width="1200" height="1800" style="object-position:50% 78%"><figcaption class="tag">Temsili stok fotoğraf</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="yorumlar">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="eyebrow rv">Yorumlar</p><h2 class="rv d1">Dost sahipleri anlatıyor.</h2></div>
+        <p class="lead rv d2">Google Haritalar'da 4,3 puan, 6 yorum.</p>
+      </div>
+      <div class="quotes">
+        <blockquote class="rv">
+          <p>Kedimin ayağı yaralanmıştı. Hasan Bey'e ulaşıp durumu anlattım ve ilaçlar önerdi… Üç gün içinde mucizevi şekilde yara düzeldi. Çok teşekkür ediyoruz.</p>
+          <footer><span>merve tüerker · Google</span></footer>
+        </blockquote>
+        <blockquote class="rv d1">
+          <p>Gerek mesleki bilgisi gerek insan ilişkileri ve doğru kişiliği ile en iyi hizmeti alabileceğiniz adres, biz kendisinden çok memnunuz.</p>
+          <footer><span>Alperen Öztürk · Google</span></footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="ziyaret" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="eyebrow rv">Ziyaret</p><h2 class="rv d1">Banaz'ın merkezinde.</h2></div>
+      </div>
+      <div class="visit">
+        <div class="panel rv">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+            <h3>Çalışma saatleri</h3>
+            <span class="badge js-badge">Pzt–Cmt açık</span>
+          </div>
+          <ul class="hours" id="hours">
+            <li data-d="1"><span>Pazartesi</span><span>09:00 – 18:30</span></li>
+            <li data-d="2"><span>Salı</span><span>09:00 – 18:30</span></li>
+            <li data-d="3"><span>Çarşamba</span><span>09:00 – 18:30</span></li>
+            <li data-d="4"><span>Perşembe</span><span>09:00 – 18:30</span></li>
+            <li data-d="5"><span>Cuma</span><span>09:00 – 18:30</span></li>
+            <li data-d="6"><span>Cumartesi</span><span>09:00 – 18:30</span></li>
+            <li data-d="0"><span>Pazar</span><span class="off">Kapalı</span></li>
+          </ul>
+          <p class="note" style="margin-top:18px">Resmî tatil ve bayramlarda saatler değişebilir; gelmeden önce aramanızı öneririz.</p>
+        </div>
+        <div class="map rv d1">
+          <iframe title="Hasan Yalçın Veteriner Kliniği konumu" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=38.7373623,29.755165&amp;z=16&amp;hl=tr&amp;output=embed"></iframe>
+          <div class="addr">
+            <div><strong>Atatürk Cd. No:23/B</strong><span>Cumhuriyet Mah., 64500 Banaz/Uşak</span></div>
+            <a class="btn btn-ghost btn-sm" target="_blank" rel="noopener" href="https://www.google.com/maps/place/HASAN+YAL%C3%87IN+VETER%C4%B0NER+KL%C4%B0N%C4%B0%C4%9E%C4%B0/@38.7373623,29.755165,17z/data=!4m6!3m5!1s0x14c89722c460819b:0xa07f5b36a3a6393!8m2!3d38.7373623!4d29.755165!16s%2Fg%2F11y5z_8hxb?hl=tr">Yol tarifi al ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="closing" aria-label="Randevu">
+    <img src="images/pup.jpg" alt="" loading="lazy" style="object-position:50% 70%">
+    <p class="eyebrow rv" style="color:#CFE0CF">Randevu</p>
+    <h2 class="rv d1" style="margin-top:14px">Dostunuz için bir telefon uzağınızdayız.</h2>
+    <p class="rv d2">Randevu ve bilgi için WhatsApp'tan yazın ya da arayın.</p>
+    <div class="cta rv d3">
+      <a class="btn btn-primary js-wa" href="tel:+905512029031">Randevu Al</a>
+      <a class="btn btn-ghost" href="tel:+905512029031">0551 202 90 31</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="#top" style="margin-bottom:14px"><img src="favicon.svg" alt=""><span style="color:var(--ink)">Hasan Yalçın Veteriner Kliniği</span></a>
+        <p>Veteriner Kliniği · Banaz, Uşak</p>
+      </div>
+      <div>
+        <h4>İletişim</h4>
+        <p><a href="tel:+905512029031">0551 202 90 31</a><br><a class="js-wa" href="tel:+905512029031">WhatsApp ile yazın</a></p>
+      </div>
+      <div>
+        <h4>Adres</h4>
+        <p>Cumhuriyet Mah., Atatürk Cd. No:23/B<br>64500 Banaz/Uşak</p>
+      </div>
+    </div>
+    <div class="fine">
+      <div>Bu bir tanıtım (demo) sitesidir. · Mehmet Tahir Vural · <a href="tel:+905533621771">0553 362 17 71</a> · <a href="mailto:m.tahir.vural@gmail.com">m.tahir.vural@gmail.com</a></div>
+      <div>Bilgiler Google Haritalar ve herkese açık rehber kayıtlarından derlenmiştir; yorumlar Google Haritalar'dan kısaltılarak alıntılanmıştır. Fotoğraflar temsili stok görsellerdir, kliniğe ait değildir (Pexels License): Helena Jankovičová Kováčová, Tima Miroshnichenko, Sueda Güzeldere, Ali Merchant — <a href="images/CREDITS.md">kaynaklar</a>.</div>
+    </div>
+  </div>
+</footer>
+
+<div class="mbar" id="mbar" aria-label="Hızlı iletişim">
+  <a class="btn btn-primary js-wa" href="tel:+905512029031">Randevu Al</a>
+  <a class="btn btn-ghost" href="tel:+905512029031">Ara</a>
+</div>
+
+<script>
+(function(){
+  var WA = "https://wa.me/905512029031?text=" + encodeURIComponent("Merhaba, randevu almak istiyorum.");
+  document.querySelectorAll(".js-wa").forEach(function(a){ a.href = WA; a.target = "_blank"; a.rel = "noopener"; });
+
+  // Open-now (Europe/Istanbul)
+  function nowIst(){
+    var p = new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Istanbul",weekday:"short",hour:"2-digit",minute:"2-digit",hour12:false}).formatToParts(new Date());
+    var o={}; p.forEach(function(x){o[x.type]=x.value});
+    var d = {Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[o.weekday];
+    return {d:d, m:(+o.hour%24)*60 + (+o.minute)};
+  }
+  var OPEN=540, CLOSE=1110, names=["Pazar","Pazartesi","Salı","Çarşamba","Perşembe","Cuma","Cumartesi"];
+  function update(){
+    var n=nowIst(), workday=n.d>=1&&n.d<=6, open=workday&&n.m>=OPEN&&n.m<CLOSE, text, cls;
+    if(open){ text="Şu an açık · 18:30'a kadar"; cls="open"; }
+    else{
+      var nd;
+      if(workday && n.m<OPEN) nd="Bugün";
+      else { nd = (n.d===6||n.d===0) ? "Pazartesi" : "Yarın"; }
+      text="Şu an kapalı · "+nd+" 09:00'da açılır"; cls="closed";
+    }
+    var s=document.querySelector(".js-status"); s.classList.remove("open","closed"); s.classList.add(cls);
+    document.querySelector(".js-status-text").textContent=text;
+    var b=document.querySelector(".js-badge"); b.className="badge js-badge "+cls; b.textContent=open?"Şu an açık":"Şu an kapalı";
+    document.querySelectorAll("#hours li").forEach(function(li){ li.classList.toggle("today", +li.dataset.d===n.d); });
+  }
+  update(); setInterval(update,60000);
+
+  // Nav border + mobile bar
+  var nav=document.getElementById("nav"), mbar=document.getElementById("mbar");
+  function onScroll(){ var y=window.scrollY; nav.classList.toggle("scrolled", y>8); mbar.classList.toggle("show", y>window.innerHeight*0.7); }
+  window.addEventListener("scroll", onScroll, {passive:true}); onScroll();
+
+  // Reveal
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var els=document.querySelectorAll(".rv, #heroMedia");
+  if(reduce || !("IntersectionObserver" in window)){ els.forEach(function(e){e.classList.add("in")}); return; }
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target);} }); },{rootMargin:"0px 0px -8% 0px",threshold:.08});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
