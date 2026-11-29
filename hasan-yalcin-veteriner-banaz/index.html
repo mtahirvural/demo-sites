@@ -173,6 +173,29 @@ footer.site{padding:72px 0 40px;font-size:14px;color:var(--ink-3)}
 .fine{padding-top:24px;display:grid;gap:10px;font-size:12.5px;line-height:1.6}
 .fine a{color:var(--ink-2)}
 
+
+/* farm gallery */
+.farm{background:#EEF1E8}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
+.bento figure{position:relative;border-radius:var(--radius);overflow:hidden;background:var(--cream-2)}
+.bento img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.bento figure:hover img{transform:scale(1.035)}
+.bento .b-wide{grid-column:span 8;aspect-ratio:16/10}
+.bento .b-tall{grid-column:span 4}
+.bento .b-sm{grid-column:span 4;aspect-ratio:4/3.4}
+.bento figcaption{position:absolute;left:0;right:0;bottom:0;padding:48px 24px 20px;color:#fff;background:linear-gradient(180deg,transparent,rgba(20,26,20,.55));display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
+.bento figcaption b{font-family:var(--serif);font-weight:500;font-size:24px;letter-spacing:-.01em;line-height:1.1}
+.bento figcaption small{font-size:11px;opacity:.8;white-space:nowrap}
+@media (prefers-reduced-motion: reduce){.bento img{transition:none}}
+@media (max-width:760px){
+  .bento{grid-template-columns:1fr 1fr;gap:12px}
+  .bento .b-wide{grid-column:span 2;aspect-ratio:4/3.2}
+  .bento .b-tall{grid-column:span 1;aspect-ratio:3/4.2}
+  .bento .b-sm{grid-column:span 1;aspect-ratio:3/4.2}
+  .bento figcaption{padding:36px 14px 12px;flex-direction:column;align-items:flex-start;gap:4px}
+  .bento figcaption b{font-size:19px}
+}
+
 /* mobile action bar */
 .mbar{display:none}
 
@@ -241,7 +264,7 @@ footer.site{padding:72px 0 40px;font-size:14px;color:var(--ink-3)}
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Hasan Yalçın Veteriner Kliniği — başa dön"><img src="favicon.svg" alt=""><span>Hasan Yalçın Veteriner</span></a>
     <nav class="links" aria-label="Bölümler">
-      <a href="#hakkinda">Klinik</a><a href="#hizmetler">Hizmetler</a><a href="#yorumlar">Yorumlar</a><a href="#ziyaret">Saatler &amp; Konum</a>
+      <a href="#hakkinda">Klinik</a><a href="#hizmetler">Hizmetler</a><a href="#hayvanlar">Çiftlik hayvanları</a><a href="#yorumlar">Yorumlar</a><a href="#ziyaret">Saatler &amp; Konum</a>
     </nav>
     <a class="btn btn-primary btn-sm js-wa" href="tel:+905512029031">Randevu Al</a>
   </div>
@@ -321,6 +344,23 @@ footer.site{padding:72px 0 40px;font-size:14px;color:var(--ink-3)}
       <div class="duo">
         <figure class="rv"><img src="images/exam.jpg" alt="Veteriner hekim muayene masasında bir köpeği stetoskopla dinliyor" loading="lazy" width="1600" height="1067"><figcaption class="tag">Temsili stok fotoğraf</figcaption></figure>
         <figure class="rv d1"><img src="images/cat.jpg" alt="Veteriner hekim bir kediyi stetoskopla muayene ediyor" loading="lazy" width="1200" height="1800" style="object-position:50% 78%"><figcaption class="tag">Temsili stok fotoğraf</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="sec farm" id="hayvanlar">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="eyebrow rv">Evcil ve çiftlik hayvanları</p><h2 class="rv d1">Kentin de köyün de dostları.</h2></div>
+        <p class="lead rv d2">Banaz'ın evcil dostları ve çiftlik hayvanları için. Kapsam ve randevu için lütfen kliniği arayın.</p>
+      </div>
+      <div class="bento">
+        <figure class="b-wide rv"><img src="images/farm-cow-calf.jpg" alt="Geniş bir merada inek ve buzağısı" loading="lazy" width="2000" height="1343" style="object-position:60% 55%"><figcaption><b>Büyükbaş</b><small>Temsili stok fotoğraf</small></figcaption></figure>
+        <figure class="b-tall rv d1"><img src="images/farm-barn.jpg" alt="Ahırda bir inek ve buzağının yanında çömelmiş bir kişi" loading="lazy" width="1100" height="1650" style="object-position:55% 60%"><figcaption><b>Ahırda</b><small>Temsili stok fotoğraf</small></figcaption></figure>
+        <figure class="b-sm rv"><img src="images/farm-calf.jpg" alt="Çam ormanı önünde yeşil merada bir buzağı" loading="lazy" width="1400" height="933" style="object-position:62% 50%"><figcaption><b>Buzağılar</b><small>Temsili stok fotoğraf</small></figcaption></figure>
+        <figure class="b-sm rv d1"><img src="images/farm-sheep.jpg" alt="Tepede otlayan bir koyun sürüsü" loading="lazy" width="1100" height="1650" style="object-position:50% 62%"><figcaption><b>Küçükbaş</b><small>Temsili stok fotoğraf</small></figcaption></figure>
+        <figure class="b-sm rv d2"><img src="images/farm-vet.jpg" alt="Eldivenli eller bir çiftlik hayvanına enjeksiyon uyguluyor" loading="lazy" width="1400" height="933" style="object-position:55% 50%"><figcaption><b>Saha bakımı</b><small>Temsili stok fotoğraf</small></figcaption></figure>
       </div>
     </div>
   </section>
@@ -407,7 +447,7 @@ footer.site{padding:72px 0 40px;font-size:14px;color:var(--ink-3)}
     </div>
     <div class="fine">
       <div>Bu bir tanıtım (demo) sitesidir. · Mehmet Tahir Vural · <a href="tel:+905533621771">0553 362 17 71</a> · <a href="mailto:m.tahir.vural@gmail.com">m.tahir.vural@gmail.com</a></div>
-      <div>Bilgiler Google Haritalar ve herkese açık rehber kayıtlarından derlenmiştir; yorumlar Google Haritalar'dan kısaltılarak alıntılanmıştır. Fotoğraflar temsili stok görsellerdir, kliniğe ait değildir (Pexels License): Helena Jankovičová Kováčová, Tima Miroshnichenko, Sueda Güzeldere, Ali Merchant — <a href="images/CREDITS.md">kaynaklar</a>.</div>
+      <div>Bilgiler Google Haritalar ve herkese açık rehber kayıtlarından derlenmiştir; yorumlar Google Haritalar'dan kısaltılarak alıntılanmıştır. Fotoğraflar temsili stok görsellerdir, kliniğe ait değildir (Pexels License): Helena Jankovičová Kováčová, Tima Miroshnichenko, Sueda Güzeldere, Ali Merchant, Lovesa Chang, Camilo Ospina, Emine Berre Tolun, Ahmet Yüksek, Life In Lens — <a href="images/CREDITS.md">kaynaklar</a>.</div>
     </div>
   </div>
 </footer>
