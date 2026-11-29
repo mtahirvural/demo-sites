@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#fbfaf7">
   <title>Dt. Hatice Kübra Vural Cin — Diş Hekimi · Uşak</title>
-  <meta name="description" content="Dt. Hatice Kübra Vural Cin diş muayenehanesi, Ünalan Mah. Mimar Sinan Cd. No:85, Uşak. Kanal tedavisi, dolgu, protetik tedaviler, implant, diş beyazlatma. Randevu: 0276 227 03 61.">
+  <meta name="description" content="Dt. Hatice Kübra Vural Cin diş muayenehanesi, Ünalan Mah. Mimar Sinan Cd. No:85, Uşak. Kanal tedavisi, dolgu, protetik tedaviler, implant, diş beyazlatma. Randevu: 0501 631 98 64 (WhatsApp) · 0276 227 03 61.">
   <link rel="canonical" href="https://mtahirvural.github.io/demo-sites/dt-hatice-kubra-vural-cin-usak/">
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="./apple-touch-icon.png">
@@ -30,7 +30,7 @@
     "@context": "https://schema.org",
     "@type": "Dentist",
     "name": "Dt. Hatice Kübra Vural Diş Muayenehanesi",
-    "telephone": "+902762270361",
+    "telephone": ["+905016319864", "+902762270361"],
     "address": {"@type": "PostalAddress", "streetAddress": "Ünalan Mah. Mimar Sinan Cd. No:85 Kat:3 Daire:9", "postalCode": "64100", "addressLocality": "Merkez", "addressRegion": "Uşak", "addressCountry": "TR"},
     "geo": {"@type": "GeoCoordinates", "latitude": 38.6790795, "longitude": 29.4026219},
     "openingHoursSpecification": [
@@ -249,6 +249,8 @@
     .fine { padding-top: 1.6rem; display: flex; flex-direction: column; gap: .5rem; font-size: .76rem; line-height: 1.6; }
     .fine a { color: var(--ink-2); text-decoration: none; border-bottom: 1px solid var(--line-2); }
 
+    .tag { font-size: .66rem; letter-spacing: .08em; text-transform: uppercase; color: var(--sage-deep); background: var(--sage-soft); padding: .15rem .45rem; border-radius: 999px; vertical-align: 2px; }
+    .wafab { display: none; }
     /* mobile action bar */
     .mbar { display: none; }
 
@@ -257,6 +259,7 @@
     .rv.in { opacity: 1; transform: none; }
     .rv.d1 { transition-delay: .08s; } .rv.d2 { transition-delay: .16s; } .rv.d3 { transition-delay: .24s; }
     @media (prefers-reduced-motion: reduce) {
+      .wafab { transition: none; }
       .rv { opacity: 1; transform: none; transition: none; }
       .hero-visual img { transform: none; transition: none; }
       .card, .btn { transition: none; }
@@ -285,6 +288,7 @@
       .brand small { display: none; }
       h1 { font-size: clamp(2.6rem, 12vw, 3.3rem); margin: 1rem 0 1.1rem; }
       .hero { padding-top: 1rem; }
+      .closing .ctas { flex-direction: column; align-items: stretch; max-width: 340px; margin: 0 auto; }
       .hero-visual { aspect-ratio: 16 / 10.5; }
       .lede { font-size: 1rem; }
       .ctas { margin-top: 1.6rem; }
@@ -306,6 +310,15 @@
       }
       .mbar.show { transform: none; }
       .mbar .btn { flex: 1; padding: .85rem 1rem; }
+      .wafab {
+        display: grid; place-items: center; position: fixed; right: 1rem; bottom: calc(1rem + env(safe-area-inset-bottom)); z-index: 61;
+        width: 56px; height: 56px; border-radius: 50%; background: #25d366; color: #fff; text-decoration: none;
+        box-shadow: 0 14px 34px -10px rgba(18,140,74,.55), 0 0 0 4px rgba(255,255,255,.7);
+        transition: transform .6s var(--ease), bottom .6s var(--ease);
+      }
+      .wafab svg { width: 28px; height: 28px; }
+      .wafab:active { transform: scale(.94); }
+      body.bar-on .wafab { bottom: calc(5.4rem + env(safe-area-inset-bottom)); }
     }
   </style>
 </head>
@@ -323,7 +336,7 @@
         <li><a href="#tedaviler">Tedaviler</a></li>
         <li><a href="#ziyaret">Saatler &amp; Konum</a></li>
       </ul>
-      <a class="btn btn-primary btn-sm" href="tel:+902762270361">Randevu Al</a>
+      <a class="btn btn-primary btn-sm" href="https://wa.me/905016319864?text=Merhaba%2C%20randevu%20almak%20istiyorum." target="_blank" rel="noopener">Randevu Al</a>
     </div>
   </header>
 
@@ -335,8 +348,8 @@
           <h1 class="rv d1">Hatice Kübra<br><em>Vural Cin</em></h1>
           <p class="lede rv d2">Uşak Merkez, Ünalan’daki muayenehanede; her adımı önceden anlatılan, sakin ve özenli bir diş hekimliği deneyimi.</p>
           <div class="ctas rv d3">
-            <a class="btn btn-primary" href="tel:+902762270361">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>
+            <a class="btn btn-primary" href="https://wa.me/905016319864?text=Merhaba%2C%20randevu%20almak%20istiyorum." target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24s-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.17.24-.64.8-.78.97-.14.17-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>
               Randevu Al
             </a>
             <a class="btn btn-ghost" href="tel:+902762270361">
@@ -461,7 +474,7 @@
           </ul>
           <div class="addr rv d3">
             <p>Ünalan Mah. Mimar Sinan Cd. No:85, Kat 3, Daire 9<br>64100 Merkez / Uşak</p>
-            <p><a href="tel:+902762270361">0276 227 03 61</a> · <a href="https://www.instagram.com/dthkubrav" target="_blank" rel="noopener">@dthkubrav</a></p>
+            <p><a href="https://wa.me/905016319864?text=Merhaba%2C%20randevu%20almak%20istiyorum." target="_blank" rel="noopener">0501 631 98 64</a> <span class="tag">WhatsApp</span> · <a href="tel:+902762270361">0276 227 03 61</a> · <a href="https://www.instagram.com/dthkubrav" target="_blank" rel="noopener">@dthkubrav</a></p>
           </div>
         </div>
         <div class="map rv d1">
@@ -489,10 +502,11 @@
     <section class="closing">
       <img src="./images/room.jpg" alt="" loading="lazy" width="1800" height="1200">
       <div class="wrap">
-        <h2 class="rv">Randevunuzu <em>bir telefonla</em> planlayın.</h2>
-        <p class="rv d1">Hafta içi 09:30–19:00, cumartesi 09:30–13:00 saatleri arasında muayenehaneye ulaşabilirsiniz.</p>
+        <h2 class="rv">Randevunuzu <em>bir mesajla</em> planlayın.</h2>
+        <p class="rv d1">Hafta içi 09:30–19:00, cumartesi 09:30–13:00 saatleri arasında WhatsApp’tan yazabilir ya da muayenehaneyi arayabilirsiniz.</p>
         <div class="ctas rv d2">
-          <a class="btn btn-primary" href="tel:+902762270361">Randevu Al</a>
+          <a class="btn btn-primary" href="https://wa.me/905016319864?text=Merhaba%2C%20randevu%20almak%20istiyorum." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24s-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.17.24-.64.8-.78.97-.14.17-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg> Randevu Al</a>
+          <a class="btn btn-ghost" href="tel:+902762270361">Ara · 0276 227 03 61</a>
           <a class="btn btn-ghost" href="https://www.doktorsitesi.com/hatice-kubra-vural-cin/dis-hekimi/usak" target="_blank" rel="noopener">Online randevu ↗</a>
         </div>
       </div>
@@ -514,7 +528,8 @@
         </div>
         <div>
           <h4>İletişim</h4>
-          <p><a href="tel:+902762270361">0276 227 03 61</a></p>
+          <p><a href="https://wa.me/905016319864?text=Merhaba%2C%20randevu%20almak%20istiyorum." target="_blank" rel="noopener">0501 631 98 64 · WhatsApp</a></p>
+          <p><a href="tel:+902762270361">0276 227 03 61 · Muayenehane</a></p>
           <p><a href="https://www.instagram.com/dthkubrav" target="_blank" rel="noopener">Instagram · @dthkubrav</a></p>
         </div>
       </div>
@@ -527,9 +542,11 @@
   </footer>
 
   <div class="mbar" id="mbar">
-    <a class="btn btn-primary" href="tel:+902762270361">Randevu Al</a>
+    <a class="btn btn-primary" href="https://wa.me/905016319864?text=Merhaba%2C%20randevu%20almak%20istiyorum." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24s-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.17.24-.64.8-.78.97-.14.17-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg> Randevu Al</a>
     <a class="btn btn-ghost" href="tel:+902762270361">Ara</a>
   </div>
+
+  <a class="wafab" id="wafab" href="https://wa.me/905016319864?text=Merhaba%2C%20randevu%20almak%20istiyorum." target="_blank" rel="noopener" aria-label="WhatsApp ile randevu al"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24s-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.17.24-.64.8-.78.97-.14.17-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg></a>
 
   <script>
     (function () {
@@ -541,7 +558,7 @@
       function onScroll() {
         var y = window.scrollY;
         nav.classList.toggle('scrolled', y > 8);
-        mbar.classList.toggle('show', y > 520);
+        mbar.classList.toggle('show', y > 520); document.body.classList.toggle('bar-on', y > 520);
       }
       window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
 
